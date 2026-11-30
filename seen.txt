@@ -286,6 +286,9 @@
 2026-11-28T11:09:10+00:00
 2026-11-28T15:11:27+00:00
 2026-11-29T06:50:28+00:00
+2026-11-30T06:21:46+00:00
+2026-11-30T08:48:12+00:00
+2026-11-30T09:07:51+00:00
 https://realty.rbc.ru/news/6a66a91e9a794738bbe88fc9
 https://realty.rbc.ru/news/6a6733449a7947aae6bfcc52
 https://realty.rbc.ru/news/6a723bbf9a7947684f47abf0
@@ -488,4 +491,5 @@ https://www.kommersant.ru/doc/9132076
 https://www.kommersant.ru/doc/9145102
 https://www.kommersant.ru/doc/9145335
 https://www.kommersant.ru/doc/9145356
+https://www.kommersant.ru/doc/9145365
 https://www.kommersant.ru/doc/9145366
