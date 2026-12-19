@@ -336,6 +336,10 @@
 2026-12-17T07:40:00+00:00
 2026-12-17T09:07:55+00:00
 2026-12-17T15:30:51+00:00
+2026-12-18T13:58:16+00:00
+2026-12-18T17:05:58+00:00
+2026-12-19T10:40:49+00:00
+2026-12-19T11:22:23+00:00
 https://realty.rbc.ru/news/6a66a91e9a794738bbe88fc9
 https://realty.rbc.ru/news/6a6733449a7947aae6bfcc52
 https://realty.rbc.ru/news/6a723bbf9a7947684f47abf0
@@ -577,4 +581,5 @@ https://www.kommersant.ru/doc/9186787
 https://www.kommersant.ru/doc/9186835
 https://www.kommersant.ru/doc/9188197
 https://www.kommersant.ru/doc/9202808
+https://www.kommersant.ru/doc/9203594
 https://www.myweekend.ru/doc/9182934
